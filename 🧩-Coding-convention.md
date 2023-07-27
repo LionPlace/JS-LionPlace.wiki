@@ -29,7 +29,7 @@ npm 5+를 사용한다면 다음 명령어를 통해 모든 패키지를 설치�
 > npm install -D eslint-config-prettier eslint-plugin-prettier
 ```
 7. 프로젝트의 루트 디렉토리에 `.eslintrc.json` 파일을 생성하고 다음 내용을 작성한다.
-```json
+```js
 {
   "extends": ["airbnb", "prettier"], //이 설정 파일은 airbnb 스타일 가이드와 prettier의 스타일 가이드를 확장한다.
   "plugins": ["prettier"], //prettier 플러그인을 사용한다.
