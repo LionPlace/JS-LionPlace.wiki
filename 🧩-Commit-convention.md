@@ -2,7 +2,7 @@
 
 **협업을 진행할 때 누적되는 커밋을 상호간의 코드 리뷰와 이전 로그 탐색을 위해 커밋 메세지에 통일성을 부여해 가독성을 높이자!!!**
 
-# 메세지 구조
+# 1. 메세지 구조
 
 - 메세지는 **제목**, **본문**, **꼬리말**로 나누고 각각 공백을 두어 구분하자!!! 
 ```bash
@@ -17,7 +17,7 @@
 - `body`    : 긴 설명이 필요할 때 작성한다. **어떻게 했는지가 아닌, 무엇을 왜 했는지** 작성한다.
 - `footer`  : issue tracker ID를 명시하고 싶은 경우 작성한다. (권장)
 
-# `type`
+# 2. `type`
 
 - 타입은 태그와 제목으로 구성되며, 태그는 영어로 쓰고 첫 글자는 대문자로 작성한다.
 `태그: 제목` 의 형태이며 제목 앞에만 띄어쓰기가 있다.
@@ -40,9 +40,9 @@
 | Remove | 파일을 삭제하는 작업만 수행한 경우
 
 
-# 태그 작성 방법
+# 3. 태그 작성 방법
 
-## 1. 기능
+## 3.1. 기능
 
 - Feat, Fix, Design, !BREAKING CHANGE 태그가 기능 태그의 종류다.
 
@@ -58,7 +58,7 @@ Design: CSS 등 사용자 UI 디자인 변경
   "Fix(database): "
   ```
 
-## 2. 개선
+## 3.2. 개선
 
 - Style, Refactor, Comment 태그가 개선 태그의 종류다.
 
@@ -70,7 +70,7 @@ Comment: 필요한 주석 추가 및 변경
 
 Style의 경우 오타 수정, 탭 사이즈 변경, 변수명 변경 등에 해당하고, Refactor의 경우 코드를 리팩토링 하는 경우에 적용할 수 있다. 
 
-## 3. 그 외
+## 3.3. 그 외
 
 - Docs, Test, Chore, Rename, Remove 태그가 그 외 태그의 종류다.
 
@@ -86,7 +86,7 @@ Docs의 경우 README.md 수정 등에 해당하고, Test는 test 폴더 내부�
 
 Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈의 변경에 해당된다. 
 
-# 제목 작성법
+# 4. 제목 작성법
 제목은 코드 변경 사항에 대한 짧은 요약을 나타낸다.
 
 **제목은 아래의 규칙을 지키자!!!**
@@ -100,7 +100,7 @@ Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈
 5. 첫 글자는 대문자로 작성한다.
 6. "Fix", "Add", "Change"의 명령어로 시작한다.
 
-# 본문 작성 방법
+# 5. 본문 작성 방법
 
 **본문은 아래의 규칙을 지키자!!!**
 
@@ -108,7 +108,7 @@ Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈
 2. 본문 내용은 양에 구애받지 않고 최대한 상세히 작성한다.
 3. 본문 내용은 어떻게 변경했는지 보다 무엇을 변경했는지 또는 왜 변경했는지를 설명한다.
 
-# 꼬리말 작성 방법
+# 6. 꼬리말 작성 방법
 
 **꼬리말은 아래의 규칙을 지키자!!!**
 
@@ -121,7 +121,7 @@ Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈
     - Ref: 참고할 이슈가 있을 때 사용
     - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
       - Fixes: #45 Related to: #34, #23
-# 작성 예시
+# 7. 작성 예시
 1. 
 ```bash
 Design: Update dashboard UI
@@ -143,14 +143,14 @@ Related to: #129, #74
 ```
 
 
-# gitmoji
+# 8. gitmoji
 - 터미널에서 소스를 커밋할때 gitmoji-cli를 이용하면 이모지를 함께 커밋내용에 간단하게 포함시킬수 있다.
 
-## Install
+## 8.1. Install
 ```bash
 > npm i gitmoji-cli
 ```
-## Usage
+## 8.2. Usage
 1. 먼저 git add 명령어로 변경 사항을 스테이징 하고, `git commit -m` 대신에  `gitmoji -c` 로 커밋메시지를 작성하면 된다.
 2. 커맨드를 실행하면 emoji 리스트들이 나와 화살표를 이용해 위아래로 이동하며 선택을 하거나 원하는 keyword를 작성하여 emoji를 고를 수도 있다.
 
@@ -177,7 +177,7 @@ Related to: #129, #74
 ```
 
 
-# [Gitmoji - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode)
+# 9. [Gitmoji - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode)
 
 1. 확장프로그램에서 설치
 
@@ -196,7 +196,7 @@ Related to: #129, #74
 ![스크린샷 2023-07-28 00 43 28](https://github.com/ryudg/js-LionPlace/assets/103430498/ee7039f5-70a6-43a5-b06d-601169934d73)
 
 
-## gitmoji 설명
+# 10. gitmoji 설명
 
 
 |아이콘|코드|설명|원문|
