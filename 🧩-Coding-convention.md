@@ -30,13 +30,35 @@ npm 5+를 사용한다면 다음 명령어를 통해 모든 패키지를 설치�
 ```
 7. 프로젝트의 루트 디렉토리에 `.eslintrc.json` 파일을 생성하고 다음 내용을 작성한다.
 ```json
-{  
-  "extends": ["airbnb", "prettier"],  
-  "plugins": ["prettier"],  
-  "rules": {  
-    "prettier/prettier": ["error"]  
-  },  
-}  
+{
+  "extends": ["airbnb", "prettier"], //이 설정 파일은 airbnb 스타일 가이드와 prettier의 스타일 가이드를 확장한다.
+  "plugins": ["prettier"], //prettier 플러그인을 사용한다.
+  "rules": {
+    "prettier/prettier": ["error"], //prettier에서 발생한 모든 스타일 경고를 에러로 취급한다.
+    "no-unused-vars": "warn", //선언했으나 사용되지 않은 변수가 있다면 경고로 표시한다.
+    "no-undef": "off" //알 수 없는 값에 대해 경고를 끈다.
+  },
+  "env": {
+    "browser": true, //브라우저 환경에서 작동할지 여부를 설정한다.
+    "node": true, //Node 환경에서 작동할지 여부를 설정한다.
+    "es2021": true //ECMAScript 2021 표준을 지원할지 여부를 설정한다.
+  },
+  "overrides": [
+    {
+      "env": {
+        "node": true //Node 환경에서 작동할지 여부를 설정한다.
+      },
+      "files": [".eslintrc.{js,cjs}"], //이 설정이 적용되는 파일들의 패턴을 명시한다.
+      "parserOptions": {
+        "sourceType": "script" //설정 파일의 소스 타입을 'script'로 명시한다.
+      }
+    }
+  ],
+  "parserOptions": {
+    "ecmaVersion": "latest", //마지막 ECMASclima의 버전을 사용해 파싱한다.
+    "sourceType": "module" //전체 프로젝트의 소스 타입을 'module'로 명시한다.
+  }
+}
 ```
 
 8. 프로젝트의 루트 디렉토리에 `.prettierrc` 파일을 생성하고 [Prettier config file](https://github.com/prettier/prettier#configuration-file)을 참고하여 원하는 포맷팅 옵션을 설정한다.
@@ -56,7 +78,6 @@ npm 5+를 사용한다면 다음 명령어를 통해 모든 패키지를 설치�
   "tabWidth": 2, // 탭 너비 
   "trailingComma": "all", // 여러 줄을 사용할 때, 후행 콤마 사용 방식
   "useTabs": false, // 탭 사용 여부
-  "vueIndentScriptAndStyle": true, // Vue 파일의 script와 style 태그의 들여쓰기 여부 (v1.19.0)
   "rangeStart": 0, // 포맷팅을 부분 적용할 파일의 시작 라인 지정
   "requirePragma": false, // 파일 상단에 미리 정의된 주석을 작성하고 Pragma로 포맷팅 사용 여부 지정 (v1.8.0)
   "insertPragma": false, // 미리 정의된 @format marker의 사용 여부 (v1.8.0)
