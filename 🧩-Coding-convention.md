@@ -1,9 +1,8 @@
 > 참고: <br>
 > [eslint-config-airbnb](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) <br>
 > [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) <br>
-> [Airbnb JavaScript Style Guide - kr](https://github.com/parksb/javascript-style-guide)
-> [Integrating Prettier + ESLint + Airbnb Style Guide in VSCode
-](https://echobind.com/post/integrating-prettier-eslint-airbnb-style-guide-in-vscode)
+> [Airbnb JavaScript Style Guide - kr](https://github.com/parksb/javascript-style-guide)  <br>
+> [Integrating Prettier + ESLint + Airbnb Style Guide in VSCode](https://echobind.com/post/integrating-prettier-eslint-airbnb-style-guide-in-vscode)
 
 **코딩 컨벤션, 가독성이 좋고 유지보수가 용이한 코드를 작성하기 위한 코딩 스타일 규약. 코딩 컨벤션을 준수하면 성능에 영향을 주거나 오류를 발생시키는 잠재적 위험 요소를 줄일 수 있다.**
 
