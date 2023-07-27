@@ -16,7 +16,7 @@
 [Idiomatic JavaScript Style Guide](https://github.com/rwaldron/idiomatic.js/tree/master/translations/ko_KR) <br>
 [Google Style Guide](https://google.github.io/styleguide/jsguide.html) <br>
 
-# 2. Install
+# 2. Airbnb Style Guide Install
 1. [npm](https://github.com/npm/npm)과 [npx](https://github.com/zkat/npx)를 설치한다.
 2. VSCode 익스텐션 [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)를 설치한다.
 4. ESLint와 Prettier 라이브러리를 프로젝트에 설치한다. 프로젝트의 루트 디렉토리에서 다음 명령어를 실행한다.
@@ -97,3 +97,81 @@ npm 5+를 사용한다면 다음 명령어를 통해 모든 패키지를 설치�
 ```
 
 9. VSCode의 User Setting 파일(setting.json)에 `"editor.formatOnSave": true`를 삽입한다.
+
+# 3. 명명 규칙
+- 단어를 생략하거나 약어를 사용하지 않는다. 단, HTML,URL 등과 같은 범용적인 약어는 사용할 수 있다. 약어 사용시에는 모두 대문자로 작성한다.
+- 한글 발음을 로마자로 그대로 표기하지 않는다
+- 특수 문자는 가급적 사용하지 않는다. 단, 상수의 이름에서 단어를 구분하기 위한 용도와 Private 지시자 표시를 위하여 언더스코어(_)를 사용한다
+- 2글자 이상 대문자를 연속해서 사용하지 않는다. 단, 상수 이름이나 약어는 예외로 한다
+- 상수 이름이나 약어 이름을 대문자를 사용한다
+- 이름을 통해 역할과 목적을 할 수 있도록 간결하고 명료하게 작성한다
+
+
+## 3.1 함수: 카멜 표기법 ([CamelCase](http://en.wikipedia.org/wiki/CamelCase))
+- 동사를 사용하여 작성한다
+- 카멜 표기법을 준수한다. 복합어 이름은 첫 번째 단어를 소문자로 작성하고, 두 번째 이상의 단어 첫 글자를 대문자로 작성하여 단어를 구분한다.
+- Getter, Setter 메소드는 반드시 'get + 멤버변수 이름', 'set + 멤버변수 이름' 형식으로 작성한다. 
+  단, Getter 메소드의 반환값이 Boolean 인 경우 get 대신 is 조합을 사용한다
+- 이벤트 핸들러 메소드는 handle + 이벤트명 으로 시작하도록 정의한다. 
+  브라우저에서 제공하는 이벤트가 아니라 특정 모듈이나 함수에서 비동기 콜백 함수(이벤트) 모델을 사용하는 경우에도 동일하다.
+```js
+// 나쁜 예
+apple();
+car();
+
+// 좋은 예
+isChecked();
+getElement();
+```
+
+## 3.2 변수: 카멜 표기법 ([CamelCase](http://en.wikipedia.org/wiki/CamelCase))
+- 변수명은 길어도 좋으니 한 눈에 알아볼 수 있도록 최대한 명시적으로 작성한다
+- 변수 이름은 명사를 사용하여 작성한다
+- 카멜 표기법을 준수한다. 복합어 이름은 첫 번째 단어를 소문자로 작성하고, 두 번째 이상의 단어 첫 글자를 대문자로 작성하여 단어를 구분한다.
+- 변수 이름의 첫 글자로 연속된 두 개의 언더스코어(__) 기호와 달러 기호($)는 사용하지 않는다.
+- 변수 이름은 한 글자 이상으로 사용 의도를 충분히 알 수 있을 만큼 간결하고 명확하게 작성한다. 단, 임시 변수는 한 글자 이름을 사용할 수 있다.
+
+## 3.3 파일명
+- JavaScript 파일은 하나의 디렉토리 아래에 서브 디렉토리 단위로 나누어 작성한다.
+- JavaScript 파일은 네임스페이스를 포함하여 모듈 단위로 구성한다. 파일 이름 규칙은 각각 네임스페이스 + 모듈 이름 규칙을 따른다
+
+![스크린샷 2023-07-28 03 53 13](https://github.com/ryudg/js-LionPlace/assets/103430498/f10dfa48-e15b-43c2-9411-63b6904b4152)
+
+
+# 4. HTML/CSS
+> [NHN 코딩 컨벤션](https://nuli.navercorp.com/data/convention/NHN_Coding_Conventions_for_Markup_Languages.pdf)
+
+## 4.1 HTML
+1. 유효하고 읽을 수 있는 DOM 작성
+2. 인라인 스타일과 스크립트를 사용하지 않기
+3. 웹 접근성 준수하기
+4. 이미지에 alt 태그 사용
+5. 페이지 단 하나의 h1
+6. 제목 및 메타 태그 사용(SEO 최적화) 
+7. html의 유효성을 검사
+
+## 4.2 CSS
+- 미디어 쿼리 사용
+
+- 마진상쇄
+flex 에서는 마진상쇄가 일어나지 않으니 고려하지 않아도 된다. flex가 아니라면 밑의 사항 지키기
+자식 요소는 margin-top 만 사용한다.
+부모 요소는 padding 으로 조절, margin 사용하지 않는다.
+[빈 요소](https://developer.mozilla.org/ko/docs/Glossary/Void_element)는 height , min-height , max-height 셋 중 하나를 준다.
+
+- 상황에 따른 적절한 단위 사용
+rem 단위
+폰트사이즈, 마진, 패딩.
+px 단위
+브라우저 크기 상관없이 정확히 고정된 사이즈여야 할 때.
+border-radius, border-line
+백분율(%) 단위
+가로 비율에 따른 반응형에 사용한다.(부모 요소의 크기에 영향을 받음)
+이미지에 사용.
+너비를 주고, 세로는 auto로 하여 종횡비를 맞춰 늘어나고 줄어들게 한다.(global style에 적용되어있다.)
+vh(viewport height) 단위
+세로 비율에 따른 반응형에 사용한다.(보여지는 브라우저 화면에 영향을 받음)
+
+- float, flex, grid 
+주 레이아웃은 flex로 처리한다.
+float와 grid는 사용을 지양한다.
