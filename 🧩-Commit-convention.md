@@ -122,6 +122,7 @@ Chore의 경우 package.json의 변경이나 dotenv의 요소 변경 등, 모듈
     - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
       - Fixes: #45 Related to: #34, #23
 # 작성 예시
+1. 
 ```bash
 Design: Update dashboard UI
 
@@ -131,4 +132,115 @@ Resolves: #420
 Ref: #321
 Related to: #215, #270
 ```
+2. 
+```bash
+Feat: Add login function
 
+Implemented login function using OAuth2
+
+Resolves: #232
+Related to: #129, #74
+```
+
+
+# gitmoji
+- 터미널에서 소스를 커밋할때 gitmoji-cli를 이용하면 이모지를 함께 커밋내용에 간단하게 포함시킬수 있다.
+
+## Install
+```bash
+> npm i gitmoji-cli
+```
+## Usage
+1. 먼저 git add 명령어로 변경 사항을 스테이징 하고, `git commit -m` 대신에  `gitmoji -c` 로 커밋메시지를 작성하면 된다.
+2. 커맨드를 실행하면 emoji 리스트들이 나와 화살표를 이용해 위아래로 이동하며 선택을 하거나 원하는 keyword를 작성하여 emoji를 고를 수도 있다.
+
+```bash
+❯ npx gitmoji -c
+✔ Gitmojis fetched successfully, these are the new emojis:
+? Choose a gitmoji: (Use arrow keys or type to search)
+❯ 🎨  - Improve structure / format of the code. 
+  ⚡️  - Improve performance. 
+  🔥  - Remove code or files. 
+  🐛  - Fix a bug. 
+  🚑️  - Critical hotfix. 
+  ✨  - Introduce new features. 
+  📝  - Add or update documentation. 
+(Move up and down to reveal more choices)
+```
+
+3. emoji를 선택한 후에는 commit title과 commit message를 작성하고 엔터를 치면 commit을 완료하면 된다.
+
+```bash
+? Choose a gitmoji: 📦️  - Add or update compiled files or packages.
+? Enter the commit title [21/48]: Feat: Add gitmoji-cli
+? Enter the commit message: Add CLI for using emojis in git commit messages
+```
+
+
+# [Gitmoji - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode)
+
+1. 확장프로그램에서 설치
+
+![스크린샷 2023-07-28 00 40 41](https://github.com/ryudg/js-LionPlace/assets/103430498/ee61b7ef-19ad-489f-bcf2-bdd1eb69b22f)
+
+2. 아이콘으로 Gitmoji 선택 
+
+![스크린샷 2023-07-28 00 42 56](https://github.com/ryudg/js-LionPlace/assets/103430498/962e744a-6ce9-47a8-8713-1f4cba8a4f25)
+
+3. 알맞는 Gitmoji 선택 후
+
+![스크린샷 2023-07-28 00 43 02](https://github.com/ryudg/js-LionPlace/assets/103430498/b45e0b72-70b5-4b73-90de-35b86fc6ec5d)
+
+4. commit 진행
+
+![스크린샷 2023-07-28 00 43 28](https://github.com/ryudg/js-LionPlace/assets/103430498/ee7039f5-70a6-43a5-b06d-601169934d73)
+
+
+## gitmoji 설명
+
+
+|아이콘|코드|설명|원문|
+|----|----|----|----|
+
+
+🎨 | 코드의 형식 / 구조를 개선 할 때
+-- | --
+📰 | 새 파일을 만들 때
+📝 | 사소한 코드 또는 언어를 변경할 때
+🐎 | 성능을 향상시킬 때
+📚 | 문서를 쓸 때
+🐛 | 버그 reporting할 때, @FIXME 주석 태그 삽입
+🚑 | 버그를 고칠 때
+🐧 | 리눅스에서 무언가를 고칠 때
+🍎 | Mac OS에서 무언가를 고칠 때
+🏁 | Windows에서 무언가를 고칠 때
+🔥 | 코드 또는 파일 제거할 때 , @CHANGED주석 태그와 함께
+🚜 | 파일 구조를 변경할 때 . 🎨과 함께 사용
+🔨 | 코드를 리팩토링 할 때
+☔️ | 테스트를 추가 할 때
+🔬 | 코드 범위를 추가 할 때
+💚 | CI 빌드를 고칠 때
+🔒 | 보안을 다룰 때
+⬆️ | 종속성을 업그레이드 할 때
+⬇️ | 종속성을 다운 그레이드 할 때
+⏩ | 이전 버전 / 지점에서 기능을 전달할 때
+⏪ | 최신 버전 / 지점에서 기능을 백 포트 할 때
+👕 | linter / strict / deprecation 경고를 제거 할 때
+💄 | UI / style 개선시
+♿️ | 접근성을 향상시킬 때
+🚧 | WIP (진행중인 작업)에 커밋, @REVIEW주석 태그와 함께 사용
+💎 | New Release
+🔖 | 버전 태그
+🎉 | Initial Commit
+🔈 | 로깅을 추가 할 때
+🔇 | 로깅을 줄일 때
+✨ | 새로운 기능을 소개 할 때
+⚡️ | 도입 할 때 이전 버전과 호환되지 않는 특징, @CHANGED주석 태그 사용
+💡 | 새로운 아이디어, @IDEA주석 태그
+🚀 | 배포 / 개발 작업 과 관련된 모든 것
+🐘 | PostgreSQL 데이터베이스 별 (마이그레이션, 스크립트, 확장 등)
+🐬 | MySQL 데이터베이스 특정 (마이그레이션, 스크립트, 확장 등)
+🍃 | MongoDB 데이터베이스 특정 (마이그레이션, 스크립트, 확장 등)
+🏦 | 일반 데이터베이스 별 (마이그레이션, 스크립트, 확장명 등)
+🐳 | 도커 구성
+🤝 | 파일을 병합 할 때
