@@ -149,29 +149,30 @@ getElement();
 5. 페이지 단 하나의 h1
 6. 제목 및 메타 태그 사용(SEO 최적화) 
 7. html의 유효성을 검사
+8. 이미지 및 성능 최적화 검사
 
 ## 4.2 CSS
-- 미디어 쿼리 사용
+1. 미디어 쿼리 사용
 
-- 마진상쇄
+2. 마진상쇄
 flex 에서는 마진상쇄가 일어나지 않으니 고려하지 않아도 된다. flex가 아니라면 밑의 사항 지키기
 자식 요소는 margin-top 만 사용한다.
 부모 요소는 padding 으로 조절, margin 사용하지 않는다.
 [빈 요소](https://developer.mozilla.org/ko/docs/Glossary/Void_element)는 height , min-height , max-height 셋 중 하나를 준다.
 
-- 상황에 따른 적절한 단위 사용
-rem 단위
-폰트사이즈, 마진, 패딩.
-px 단위
-브라우저 크기 상관없이 정확히 고정된 사이즈여야 할 때.
-border-radius, border-line
-백분율(%) 단위
-가로 비율에 따른 반응형에 사용한다.(부모 요소의 크기에 영향을 받음)
-이미지에 사용.
-너비를 주고, 세로는 auto로 하여 종횡비를 맞춰 늘어나고 줄어들게 한다.(global style에 적용되어있다.)
-vh(viewport height) 단위
-세로 비율에 따른 반응형에 사용한다.(보여지는 브라우저 화면에 영향을 받음)
+3. 상황에 따른 적절한 단위 사용
+1. rem 단위
+    - 폰트사이즈, 마진, 패딩.
+2. px 단위
+    - 브라우저 크기 상관없이 정확히 고정된 사이즈여야 할 때.
+       - border-radius, border-line
+3. 백분율(%) 단위
+    - 가로 비율에 따른 반응형에 사용한다.(부모 요소의 크기에 영향을 받음)
+    - 이미지에 사용.
+       - 너비를 주고, 세로는 auto로 하여 종횡비를 맞춰 늘어나고 줄어들게 한다.(global style에 적용되어있다.)
+    - vh(viewport height) 단위
+       - 세로 비율에 따른 반응형에 사용한다.(보여지는 브라우저 화면에 영향을 받음)
 
-- float, flex, grid 
-주 레이아웃은 flex로 처리한다.
-float와 grid는 사용을 지양한다.
+4. float, flex, grid 
+    - 주 레이아웃은 flex로 처리한다.
+    - float와 grid는 사용을 지양한다.
