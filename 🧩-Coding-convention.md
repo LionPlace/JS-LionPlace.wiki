@@ -152,7 +152,7 @@ getElement();
 8. 이미지 및 성능 최적화 검사
 
 ## 4.2 CSS
-**0. class 명명 규칙 : 본인이 맡은 페이지 기준 e.g. `<div class="login-wrapper"></div>` **
+0. **class 명명 규칙 : 본인이 맡은 페이지 기준 e.g. `<div class="login-wrapper"></div>`**
 
 1. 미디어 쿼리 사용
 
